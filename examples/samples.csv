@@ -1,0 +1,6 @@
+sample_id,original,mask,texture,output
+Backpacks_4582,original/Backpacks_4582.jpg,mask/Backpacks_4582.png,texture/Backpacks_4582.png,output/Backpacks_4582.png
+Formal Shoes_2370,original/Formal Shoes_2370.jpg,mask/Formal Shoes_2370.png,texture/Formal Shoes_2370.png,output/Formal Shoes_2370.png
+Handbags_3391,original/Handbags_3391.jpg,mask/Handbags_3391.png,texture/Handbags_3391.png,output/Handbags_3391.png
+Casual Shoes_1544,original/Casual Shoes_1544.jpg,mask/Casual Shoes_1544.png,texture/Casual Shoes_1544.png,output/Casual Shoes_1544.png
+Laptop Bag_29189,original/Laptop Bag_29189.jpg,mask/Laptop Bag_29189.png,texture/Laptop Bag_29189.png,output/Laptop Bag_29189.png

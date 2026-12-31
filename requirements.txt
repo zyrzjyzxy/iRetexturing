@@ -1,0 +1,8 @@
+numpy>=1.24,<2.3
+Pillow>=10
+tqdm
+scikit-image>=0.21
+pandas
+opencv-python-headless
+largestinteriorrectangle
+jupyterlab

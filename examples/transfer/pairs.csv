@@ -1,0 +1,9 @@
+item,texture,output,source_number
+items/Formal Shoes_7241.jpg,textures/red-frabic.jpg,results/03.png,3
+items/Formal Shoes_7241.jpg,textures/green-color.jpg,results/06.png,6
+items/knapsack2.jpg,textures/ban1.png,results/07.png,7
+items/knapsack2.jpg,textures/ban2.png,results/08.png,8
+items/knapsack2.jpg,textures/green-leather.jpg,results/11.png,11
+items/knapsack2.jpg,textures/green-color.jpg,results/12.png,12
+items/hat5.png,textures/red-frabic.jpg,results/15.png,15
+items/hat5.png,textures/red-pure.png,results/16.png,16

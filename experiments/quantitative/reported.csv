@@ -1,0 +1,8 @@
+方法,LPIPS ↓,SSIM ↑,FID ↓
+Texturize,0.5847,0.1204,277.50
+Texture-Reformer,0.6161,0.3792,274.90
+CP-VTON,0.1452,0.8043,97.91
+Leffa,0.2383,0.7432,99.42
+DiffFashion,0.3034,0.5690,260.80
+DiffuseIT,0.1618,0.8074,54.96
+iRetexturing,0.1385,0.8323,75.25

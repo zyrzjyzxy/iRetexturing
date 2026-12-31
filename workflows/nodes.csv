@@ -1,0 +1,82 @@
+node_type,inference,batch_inference
+ACN_ControlNet++LoaderSingle,1,1
+AD_BatchImageLoadFromDir,0,1
+AD_ImageSaver,1,1
+AIO_Preprocessor,1,1
+AV_ControlNetPreprocessor,1,1
+Any Switch (rgthree),1,1
+AppInfo,1,0
+CLIPSetLastLayer,1,1
+CLIPTextEncode,1,1
+CM_NearestSDXLResolution,1,1
+CM_SDXLResolution,1,1
+CR Image Output,0,1
+CR Split String,0,1
+CheckpointLoaderSimple,1,1
+CheckpointLoaderSimpleWithNoiseSelect,1,1
+CheckpointLoader|pysssss,0,1
+ClipInterrogator,1,1
+ControlNetApplyAdvanced,1,1
+ControlNetLoaderAdvanced,1,1
+Convert Masks to Images,1,0
+DeepTranslatorTextNode,0,1
+EmptyImage,1,1
+Fast Groups Bypasser (rgthree),1,1
+Get resolution [Crystools],1,1
+GetNode,1,1
+GroundingDinoModelLoader (segment anything),1,1
+GroundingDinoSAMSegment (segment anything),1,1
+GrowMaskWithBlur,1,0
+IPAdapter,1,1
+IPAdapterUnifiedLoader,1,1
+Image Comparer (rgthree),1,1
+Image Overlay,1,1
+Image Rotate,1,1
+ImageCrop,1,1
+ImageGridComposite2x2,1,1
+ImageGridComposite3x3,1,1
+ImageScale,1,1
+ImageToMask,1,1
+ImageUpscaleWithModel,1,1
+InvertMask (segment anything),1,0
+KSampler,1,1
+KepStringLiteral,1,1
+LayerUtility: ColorImage,1,1
+LayerUtility: ImageBlendAdvance,1,1
+LayerUtility: ImageScaleByAspectRatio V2,1,1
+LayerUtility: PurgeVRAM,1,1
+Load Image Batch,0,1
+LoadImage,1,1
+LoadImageMask,1,1
+LoadImagesFromFolderKJ,0,1
+MaskToImage,1,1
+MathExpression|pysssss,1,1
+Note,1,1
+PlaySound|pysssss,1,1
+PreviewBridge,1,1
+PreviewImage,1,1
+PrimitiveNode,1,1
+Reroute,1,1
+SAMModelLoader (segment anything),1,1
+SDXLPromptStyler,1,1
+SapiensLoader,1,1
+SapiensSampler,1,1
+SaveImage,1,1
+Seed (rgthree),1,1
+SetLatentNoiseMask,1,1
+ShowText|pysssss,1,1
+Simple String,1,1
+String Input,1,1
+Text Concatenate,1,1
+UltimateSDUpscale,1,1
+UpscaleModelLoader,1,1
+VAEDecode,1,1
+VAEEncode,1,1
+easy cleanGpuUsed,0,1
+easy clearCacheAll,0,1
+easy float,1,1
+easy forLoopEnd,0,1
+easy forLoopStart,0,1
+easy mathInt,0,1
+easy showAnything,0,1
+ttN concat,0,1

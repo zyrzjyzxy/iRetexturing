@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use iRetexturing, please cite the paper below."
+title: "iRetexturing"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Yarui
+  - family-names: Jin
+    given-names: Yao
+  - family-names: Huang
+    given-names: Xin
+preferred-citation:
+  type: article
+  title: "iRetexturing: Intelligent fashion items retexturing via diffusion models"
+  authors:
+    - family-names: Zhang
+      given-names: Yarui
+    - family-names: Jin
+      given-names: Yao
+    - family-names: Huang
+      given-names: Xin
+  journal: Textile Research Journal
+  year: 2026
+  volume: 96
+  issue: "15-16"
+  start: 1685
+  end: 1702
+  doi: "10.1177/00405175251356681"
